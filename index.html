@@ -1,1 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jaque Cosméticos | Estética e Beleza</title>
+    <style>
+        /* Reset básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
 
+        body {
+            background-color: #ffffff;
+            color: #333333;
+        }
+
+        /* Topo / Navegação */
+        header {
+            background-color: #ffffff;
+            border-bottom: 2px solid #FFF5F5;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #D4A5A5;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #555;
+            margin-left: 20px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #D4A5A5;
+        }
+
+        /* Banner Principal (Estilo Tulípia) */
+        .hero {
+            background: linear-gradient(135deg, #FFF5F5 0%, #FFE3E3 100%);
+            padding: 80px 5%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 450px;
+        }
+
+        .hero-text {
+            max-width: 600px;
+        }
+
+        .hero-text h1 {
+            font-size: 42px;
+            color: #4A3E3E;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero-text p {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .btn-shop {
+            background-color: #D4A5A5;
+            color: white;
+            padding: 15px 35px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: background 0.3s;
+            display: inline-block;
+        }
+
+        .btn-shop:hover {
+            background-color: #B88383;
+        }
+
+        /* Seção de Categorias de Produtos */
+        .categories {
+            padding: 80px 5%;
+            text-align: center;
+        }
+
+        .categories h2 {
+            font-size: 28px;
+            color: #4A3E3E;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .categories h2::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background-color: #D4A5A5;
+            margin: 10px auto 0 auto;
+        }
+
+        .grid-categories {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background-color: #FFF5F5;
+            border-radius: 8px;
+            padding: 40px 20px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+            border: 1px solid #FFE3E3;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(212, 165, 165, 0.2);
+        }
+
+        .card h3 {
+            color: #4A3E3E;
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+
+        .card p {
+            color: #777;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #4A3E3E;
+            color: #FFF5F5;
+            padding: 40px 5%;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        footer p {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Topo do Site -->
+    <header>
+        <div class="logo">Jaque Cosméticos</div>
+        <nav>
+            <a href="#">Início</a>
+            <a href="#">Produtos</a>
+            <a href="#">Lançamentos</a>
+            <a href="#">Contato</a>
+        </nav>
+    </header>
+
+    <!-- Banner de Destaque -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Alta tecnologia em dermocosméticos</h1>
+            <p>Descubra fórmulas exclusivas criadas para transformar a saúde, o cuidado e a beleza da sua pele.</p>
+            <a href="#" class="btn-shop">Conhecer Linhas</a>
+        </div>
+    </section>
+
+    <!-- Seção de Linhas/Categorias -->
+    <section class="categories">
+        <h2>Nossas Linhas</h2>
+        <div class="grid-categories">
+            <div class="card">
+                <h3>Cuidados Faciais</h3>
+                <p>Séruns, protetores e cremes anti-idade de alta performance para o seu dia a dia.</p>
+            </div>
+            <div class="card">
+                <h3>Cuidados Corporais</h3>
+                <p>Redutores de medidas, hidratantes firmadores e esfoliantes de nível profissional.</p>
+            </div>
+            <div class="card">
+                <h3>Linha Profissional</h3>
+                <p>Protocolos avançados e cabine para esteticistas e clínicas de estética.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>&copy; 2026 Jaque Cosméticos. Todos os direitos reservados.</p>
+        <p>Inspirado em inovação, beleza e bem-estar.</p>
+    </footer>
+
+</body>
+</html>
